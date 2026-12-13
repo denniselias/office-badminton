@@ -3942,7 +3942,7 @@ vec3 mood(vec3 p){
       <h3 id="s-hard">How tough?</h3>
       <div id="s-rivals" role="group" aria-labelledby="s-hard"><button type="button" data-level="friendly">Friendly</button><button type="button" data-level="tough">Tough</button><button type="button" data-level="ruthless">Ruthless</button></div>
       <button type="button" class="tag" data-do="home">Back</button></div>
-      <button type="button" class="thing paddle primary" data-do="start">${id}<span class="label">Start match</span></button></div>
+      <button type="button" class="thing paddle primary" data-do="start" aria-label="Start match">${id}<span class="label">Start</span></button></div>
   </div>
 </section>
 
